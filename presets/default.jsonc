@@ -1,0 +1,42 @@
+//   ______  ______  ______  ______  ______  ______  ______  ______  __  __
+//  /\  ___\/\  __ \/\  ___\/\__  _\/\  ___\/\  ___\/\__  _\/\  ___\/\ \_\ \
+//  \ \  __\\ \  __ \ \___  \/_/\ \/\ \  __\\ \  __\\/_/\ \/\ \ \___\ \  __ \
+//   \ \_\   \ \_\ \_\/\_____\ \ \_\ \ \_\   \ \_____\ \ \_\ \ \_____\ \_\ \_\
+//    \/_/    \/_/\/_/\/_____/  \/_/  \/_/    \/_____/  \/_/  \/_____/\/_/\/_/
+//
+//  DEFAULT
+
+{
+  "$schema": "https://github.com/fastfetch-cli/fastfetch/raw/master/doc/json_schema.json",
+  "modules": [
+    "title",
+    "separator",
+    "os",
+    "host",
+    "kernel",
+    "uptime",
+    "packages",
+    "shell",
+    "display",
+    "de",
+    "wm",
+    "wmtheme",
+    "theme",
+    "icons",
+    "font",
+    "cursor",
+    "terminal",
+    "terminalfont",
+    "cpu",
+    "gpu",
+    "memory",
+    "swap",
+    "disk",
+    "localip",
+    "battery",
+    "poweradapter",
+    "locale",
+    "break",
+    "colors"
+  ]
+}
